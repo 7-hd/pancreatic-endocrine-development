@@ -1,0 +1,22 @@
+# All downloaded, reference and processed datasets
+data/
+
+# Intermediate analysis outputs
+results/
+figures/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Environment and temporary files
+.env
+*.tmp
+*.log
